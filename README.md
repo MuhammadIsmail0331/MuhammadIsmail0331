@@ -2,6 +2,12 @@
 🔭 I'm currently working on<br>Building a 4DOF 3D-printed robotic arm and developing automated sumo bots at NUST's Robotics & Automation Club. Also exploring robot path planning, computer vision, and simulation in MATLAB.<br>👯 I'm looking to collaborate on<br>Robotics projects involving autonomous systems, embedded AI, computer vision applications, or anything at the intersection of hardware and intelligent software — especially if it solves real-world problems.<br>🤝 I'm looking for help with<br>Advanced motion planning algorithms, ROS integration, and scaling from prototypes to production-ready robotic systems.<br>🌱 I'm currently learning<br>Robot motion planning, Computer Vision, and Robotic Simulation. Recently completed fundamentals in Robotics & Industrial Automation and actively working through advanced MATLAB coursework.<br>💬 Ask me about<br>Line-following robots, physics simulations in C++/OpenGL, mechatronics project design, navigating O/A-levels, university applications (especially from Pakistan), or how I turned setbacks into stepping stones.
 
 
+## Featured engineering projects
+
+- **[Print Dispatch](https://github.com/MuhammadIsmail0331/print-dispatch)** — a zero-dependency STL print-job checker and handoff packer. [Example job card](https://muhammadismail0331.github.io/print-dispatch/). Built with Codex assistance from our workshop handoff needs.
+- **[McLaren 6WD Sumobot](https://github.com/MuhammadIsmail0331/mclaren-6wd-sumobot)** — our RAC chassis, SolidWorks assemblies, print/laser handoffs and recorded prototype checks. Physical validation is tracked openly.
+- **[Pakistan Robotics Competition Calendar](https://github.com/MuhammadIsmail0331/pakistan-robotics-competition-calendar)** — a student robotics watchlist and research archive; confirm current editions with organisers.
+
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sh.m.ismail031@gmail.com) 
 
