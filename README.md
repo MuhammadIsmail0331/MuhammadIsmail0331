@@ -4,9 +4,9 @@
 
 ## Featured engineering projects
 
-- **[Print Dispatch](https://github.com/MuhammadIsmail0331/print-dispatch)** — a zero-dependency STL print-job checker and handoff packer. [Example job card](https://muhammadismail0331.github.io/print-dispatch/). Built with Codex assistance from our workshop handoff needs.
-- **[McLaren 6WD Sumobot](https://github.com/MuhammadIsmail0331/mclaren-6wd-sumobot)** — our RAC chassis, SolidWorks assemblies, print/laser handoffs and recorded prototype checks. Physical validation is tracked openly.
-- **[Pakistan Robotics Competition Calendar](https://github.com/MuhammadIsmail0331/pakistan-robotics-competition-calendar)** — a student robotics watchlist and research archive; confirm current editions with organisers.
+- **[Print Dispatch](https://github.com/MuhammadIsmail0331/print-dispatch)** : a zero-dependency STL print-job checker and handoff packer. [Example job card](https://muhammadismail0331.github.io/print-dispatch/).
+- **[McLaren 6WD Sumobot](https://github.com/MuhammadIsmail0331/mclaren-6wd-sumobot)** : our RAC chassis, SolidWorks assemblies, print/laser handoffs and recorded prototype checks. Physical validation is tracked openly.
+- **[Pakistan Robotics Competition Calendar](https://github.com/MuhammadIsmail0331/pakistan-robotics-competition-calendar)** : a student robotics watchlist and research archive; confirm current editions with organisers.
 
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sh.m.ismail031@gmail.com) 
